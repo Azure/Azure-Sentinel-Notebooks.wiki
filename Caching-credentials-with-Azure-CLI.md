@@ -7,7 +7,7 @@ Azure ML Compute instances have Azure CLI installed by default. Use this URL
 to [obtain the latest Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli),
 if you need to install it.
 
-In an empty cell type and execute the following:
+In an empty cell, type and execute the following:
 ```python
 !az login
 ```
