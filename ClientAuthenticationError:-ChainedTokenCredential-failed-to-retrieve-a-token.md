@@ -24,5 +24,5 @@ $ az upgrade
 ```
 From a notebook
 ```
-!az upgrade
+!az upgrade -y
 ```
