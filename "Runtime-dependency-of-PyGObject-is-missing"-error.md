@@ -21,5 +21,7 @@ ModuleNotFoundError: No module named 'gi'
 You can fix this by running the following from a notebook:
 
 ```python
-!conda install --yes -c conda-forge pygobject
+%conda install --yes -c conda-forge pygobject
 ```
+
+Make sure that this command is prefixed with a "%" and not a "!"
